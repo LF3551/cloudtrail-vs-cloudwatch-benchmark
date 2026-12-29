@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, code, or methodology, please cite both the repository and the engineering article below."
+title: "CloudTrail vs CloudWatch: The Same 100,000 Events Cost $0, $0.07 or $2.00 — Reproducible Benchmark (cloudtrail-vs-cloudwatch-benchmark)"
+type: software
+authors:
+  - family-names: Aleinikov
+    given-names: Aleksei
+    website: "https://www.alekseialeinikov.com"
+repository-code: "https://github.com/LF3551/cloudtrail-vs-cloudwatch-benchmark"
+url: "https://www.alekseialeinikov.com/en/blog/topics/security/cloudtrail-vs-cloudwatch-difference-cost-speed"
+license: MIT
+date-released: "2026-12-29"
+preferred-citation:
+  type: article
+  title: "CloudTrail vs CloudWatch: The Same 100,000 Events Cost $0, $0.07 or $2.00"
+  authors:
+    - family-names: Aleinikov
+      given-names: Aleksei
+      website: "https://www.alekseialeinikov.com"
+  journal: "Aleksei Aleinikov Engineering Journal"
+  issn: "3057-7128"
+  year: 2026
+  month: 12
+  url: "https://www.alekseialeinikov.com/en/blog/topics/security/cloudtrail-vs-cloudwatch-difference-cost-speed"
